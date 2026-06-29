@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 # Alexandre Jr. Alves
@@ -129,4 +128,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
->>>>>>> 627317aebda10384456242aa5899b019c2f40982
