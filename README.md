@@ -1,5 +1,3 @@
-<div align="center">
-
 # Alexandre Jr. Alves
 
 **Analista de Sistemas**
@@ -8,123 +6,174 @@
 
 📍 Rio de Janeiro – RJ
 
-[![Email](https://img.shields.io/badge/Email-ajr__alves@hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ajr_alves@hotmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ajralves-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajralves)
-[![Phone](https://img.shields.io/badge/Telefone-(21)_99053--5609-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5521990535609)
-
-</div>
-
 ---
 
 ## 👋 Sobre mim
 
 Tecnólogo em **Análise e Desenvolvimento de Sistemas** pela Universidade Candido Mendes.
 
-Profissional com atuação em análise, modelagem, documentação, desenvolvimento e implantação de soluções corporativas, possuindo experiência na transformação de requisitos de negócio em sistemas escaláveis, documentados e integrados.
+Profissional com experiência em análise, modelagem, documentação, desenvolvimento e implantação de soluções corporativas, transformando requisitos de negócio em sistemas escaláveis, documentados e integrados.
 
-Atuo na definição de arquiteturas de software, modelagem de processos, integração entre aplicações, bancos de dados e dispositivos conectados, com foco em **automação**, **monitoramento operacional** e **soluções orientadas a serviços**.
+Atuo na definição de arquiteturas de software, integração entre aplicações, bancos de dados e dispositivos conectados, com foco em **automação**, **Edge Computing**, **monitoramento operacional** e **plataformas distribuídas**.
 
-Experiência na documentação arquitetural utilizando **C4 Model** e **Structurizr DSL**, promovendo maior rastreabilidade, comunicação técnica e governança de sistemas.
-
----
-
-## 🛠️ Competências
-
-### Análise de Sistemas
-
-`Levantamento de requisitos` `Análise funcional e técnica` `Modelagem de processos` `Documentação de sistemas` `Diagramas técnicos` `Tomada de decisão tecnológica`
-
-### Arquitetura de Software
-
-![C4 Model](https://img.shields.io/badge/C4_Model-Architecture-0052CC?style=flat-square)
-![Structurizr](https://img.shields.io/badge/Structurizr-DSL-76923C?style=flat-square)
-![REST](https://img.shields.io/badge/APIs-REST-FF6C37?style=flat-square)
-![SOA](https://img.shields.io/badge/Arquitetura-SOA-512BD4?style=flat-square)
-
-### Desenvolvimento
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white)
-![Grails](https://img.shields.io/badge/Grails-6298AD?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-
-### Banco de Dados
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-`SQL` `Modelagem Relacional` `Normalização`
-
-### Infraestrutura
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-`Administração de ambientes` `Automação de processos` `Integração Software-Hardware` `Edge Computing`
+Tenho experiência na documentação arquitetural utilizando **C4 Model** e **Structurizr DSL**, promovendo rastreabilidade, comunicação técnica e governança de sistemas.
 
 ---
 
-## ⭐ Projeto de destaque
+# 🛠️ Competências
 
-### [Smart-Edge](https://github.com/ajralves) — Plataforma de Monitoramento, Automação e Edge Computing
+## 📋 Análise de Sistemas
 
-Plataforma arquitetada para integração entre sistemas corporativos, dispositivos de campo e plataformas de monitoramento em tempo real.
+`Levantamento de Requisitos`
+`Análise Funcional`
+`Análise Técnica`
+`Modelagem de Processos`
+`Documentação de Sistemas`
+`Casos de Uso`
+`Modelagem UML`
+`Tomada de Decisão Tecnológica`
+
+---
+
+## 🏛️ Arquitetura de Software
+
+`Arquitetura em Camadas`
+`Arquitetura Orientada a Serviços`
+`Microsserviços`
+`C4 Model`
+`Structurizr DSL`
+`Integração de Sistemas`
+`APIs REST`
+`Edge Computing`
+
+---
+
+## ⚙️ Backend
+
+`Rust`
+`TypeScript`
+`Node.js`
+`NestJS`
+`N-API`
+`APIs REST`
+
+---
+
+## 🎨 Frontend
+
+`Vue.js`
+`JavaScript`
+`HTML5`
+`CSS3`
+`Bootstrap`
+
+---
+
+## 🗄️ Banco de Dados
+
+`PostgreSQL`
+`MariaDB`
+`SQLite`
+`SQL`
+`Modelagem Relacional`
+`Normalização`
+
+---
+
+## 🐧 Infraestrutura
+
+`Linux`
+`Docker`
+`Git`
+`MQTT`
+`Integração Software-Hardware`
+`Automação de Processos`
+
+---
+
+# ⭐ Projeto de Destaque
+
+## Smart-Edge
+
+Plataforma para monitoramento, automação e Edge Computing, integrando sistemas corporativos, dispositivos IoT e plataformas de monitoramento em tempo real.
 
 | Área | Contribuições |
 |------|---------------|
-| **Requisitos** | Levantamento e análise de necessidades |
-| **Arquitetura** | Definição da solução com C4 Model e Structurizr DSL |
-| **Integração** | Backend, frontend e dispositivos conectados |
-| **Comunicação** | Fluxos de dados e APIs REST |
-| **Escalabilidade** | Estruturação para manutenção e evolução |
+| **Análise** | Levantamento de requisitos e definição de regras de negócio |
+| **Arquitetura** | Modelagem utilizando C4 Model e Structurizr DSL |
+| **Backend** | APIs REST, processamento e integração de serviços |
+| **Frontend** | Dashboard para monitoramento operacional |
+| **IoT** | Comunicação entre dispositivos utilizando MQTT |
+| **Escalabilidade** | Arquitetura preparada para evolução e manutenção |
 
-**Stack:** Java · Spring Boot · Vue.js · PostgreSQL · Linux · Structurizr DSL
+### Stack
 
-**Resultados:**
-- Padronização da documentação arquitetural
-- Maior rastreabilidade dos componentes do sistema
-- Facilidade de manutenção e evolução da plataforma
-- Visão clara da arquitetura para equipes técnicas e stakeholders
+`Rust`
+`TypeScript`
+`Node.js`
+`NestJS`
+`N-API`
+`Vue.js`
+`PostgreSQL`
+`MQTT`
+`Linux`
+`Structurizr DSL`
+
+### Resultados
+
+- Arquitetura modular e escalável.
+- Documentação arquitetural padronizada.
+- Integração entre aplicações corporativas e dispositivos IoT.
+- Maior rastreabilidade e facilidade de manutenção.
 
 ---
 
-## 📂 Outros projetos
+# 📂 Outros Projetos
 
-| Projeto | Descrição |
-|---------|-----------|
-| **Sistema de Gestão Empresarial** | Controle de estoque, vendas e processos administrativos; modelagem de dados e integração entre setores |
-| **Plataforma de Automação Residencial e Predial** | Integração software-hardware, monitoramento em tempo real e controle de ambientes |
-| **Sistema de Controle Operacional** | Automatização de rotinas, consolidação de informações e rastreabilidade operacional |
+### Sistema de Gestão Empresarial
+
+- Controle de estoque
+- Vendas
+- Financeiro
+- Integração entre setores
+- Modelagem de banco de dados
+
+### Plataforma de Automação Residencial e Predial
+
+- Integração software-hardware
+- Monitoramento em tempo real
+- Controle de dispositivos
+- Edge Computing
+
+### Sistema de Controle Operacional
+
+- Automatização de processos
+- Consolidação de informações
+- Rastreabilidade operacional
+- Dashboards gerenciais
 
 ---
 
-## 🎓 Formação acadêmica
+# 🎓 Formação Acadêmica
 
-**Tecnólogo em Análise e Desenvolvimento de Sistemas**  
+**Tecnólogo em Análise e Desenvolvimento de Sistemas**
+
 Universidade Candido Mendes
 
 ---
 
-<div align="center">
+## 🎯 Áreas de Interesse
 
-*"Transformando requisitos de negócio em sistemas escaláveis, documentados e integrados."*
+- Arquitetura de Software
+- Sistemas Distribuídos
+- Edge Computing
+- Internet das Coisas (IoT)
+- Automação Industrial
+- Engenharia de Software
+- Plataformas Corporativas
+- Desenvolvimento de APIs
+- Sistemas Embarcados com Rust
 
-</div>
-=======
-## Hi there 👋
+---
 
-<!--
-**ajralves/ajralves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> *"Transformando requisitos de negócio em sistemas escaláveis, documentados e integrados."*
